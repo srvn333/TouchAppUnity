@@ -1,0 +1,16 @@
+{
+  "pages": [
+    {
+      "title": "Makkah",
+      "content": "Makkah is a sacred city in Saudi Arabia and the holiest site in Islam. It is the birthplace of the Prophet Muhammad and home to the Kaaba, which Muslims around the world face during their daily prayers."
+    },
+    {
+      "title": "The Kaaba",
+      "content": "The Kaaba is located inside the Masjid al-Haram in Makkah. It is considered the House of God and is the focal point of the Hajj pilgrimage, which millions of Muslims perform every year."
+    },
+    {
+      "title": "Hajj and Umrah",
+      "content": "Hajj is an annual pilgrimage to Makkah and one of the five pillars of Islam. Umrah is a non-mandatory pilgrimage that can be performed at any time of the year."
+    }
+  ]
+}
